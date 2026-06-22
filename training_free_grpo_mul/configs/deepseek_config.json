@@ -1,0 +1,51 @@
+{
+    "exp_id": "grpo_trainFULL",
+    "practice": {
+        "epochs": 1,
+        "batch_size": 10,
+        "grpo_n": 3,
+        "rollout_concurrency": 1,
+        "rollout_temperature": 0.7,
+        "task_timeout": 1200,
+        "num_experiences_per_query": 1,
+        "given_ground_truth": true,
+        "do_eval": false,
+        "eval_strategy": "epoch",
+        "eval_steps": 10,
+        "eval_data_truncate": null,
+        "shuffle_data": true,
+        "rollout_data_truncate": null,
+        "restart_step": null,
+        "agent_objective": "Answer multiple-choice questions about Earth observation data analysis using geospatial tools. The final answer must be a single letter A/B/C/D.",
+        "learning_objective": "Extract generalizable strategies for Earth observation analysis: which tools to use in which order, and how to interpret results."
+    },
+    "question_ids": null,
+    "rag_dir": "./mul_training_free/chroma_db",
+    "rag_top_k": 3,
+    "eval_questions": 0,
+    "model": {
+        "model_name": "deepseek-chat",
+        "api_key": "sk-",
+        "base_url": "https://api.deepseek.com",
+        "temperature": 0.1,
+        "max_tokens": 8192,
+        "timeout": 120
+    },
+    "judge_model": {
+        "model_name": "deepseek-chat",
+        "api_key": "sk-",
+        "base_url": "https://api.deepseek.com",
+        "temperature": 0.3,
+        "max_tokens": 4096,
+        "timeout": 120
+    },
+    "practice_dataset_path": "./benchmark/question.json",
+    "eval_dataset_path": null,
+    "langchain_config_path": "./agent/config_deepseek.json",
+    "verify_module": "earth_science",
+    "use_autoplanning": false,
+    "embed_model": "./models/all-MiniLM-L6-v2",
+    "eval_output_dir": "./evaluate_langchain",
+    "output_dir": "./mul_training_free/results_placeholder",
+    "log_dir": "./mul_training_free/logs_placeholder"
+}

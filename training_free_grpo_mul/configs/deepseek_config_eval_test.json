@@ -1,0 +1,58 @@
+{
+    "exp_id": "grpo_train188",
+    "practice": {
+        "epochs": 1,
+        "batch_size": 10,
+        "grpo_n": 3,
+        "rollout_concurrency": 1,
+        "rollout_temperature": 0.7,
+        "task_timeout": 1200,
+        "num_experiences_per_query": 1,
+        "given_ground_truth": true,
+        "do_eval": false,
+        "eval_strategy": "epoch",
+        "eval_steps": 10,
+        "eval_data_truncate": null,
+        "shuffle_data": true,
+        "rollout_data_truncate": null,
+        "restart_step": null,
+        "agent_objective": "Answer multiple-choice questions about Earth observation data analysis using geospatial tools.",
+        "learning_objective": "Extract generalizable strategies for Earth observation analysis."
+    },
+    "question_ids": null,
+    "eval_question_ids": [
+        "2", "8", "12", "18", "21", "25", "29", "33", "37", "43", "46", "50", "52", "56", "60", 
+        "63", "71", "75", "79", "83", "88", "92", "94", "96", "103", "107", "111", "115", "119", 
+        "128", "130", "134", "137", "142", "144", "148", "152", "157", "163", "167", "170", "174", 
+        "179", "184", "186", "190", "194", "198", "202", "206", "210", "214", "218", "222", "226", 
+        "230", "234", "238", "242", "246"
+    ],
+    "eval_questions": 60,
+    "rag_dir": "/home/patrick/agent/Earth-Agent-main/mul_training_free/run_260415_211544_train188/chroma_db",
+    "rag_top_k": 3,
+    "model": {
+        "model_name": "deepseek-chat",
+        "api_key": "sk-",
+        "base_url": "https://api.deepseek.com",
+        "temperature": 0.1,
+        "max_tokens": 8192,
+        "timeout": 120
+    },
+    "judge_model": {
+        "model_name": "deepseek-chat",
+        "api_key": "sk-",
+        "base_url": "https://api.deepseek.com",
+        "temperature": 0.3,
+        "max_tokens": 4096,
+        "timeout": 120
+    },
+    "practice_dataset_path": "./benchmark/question.json",
+    "eval_dataset_path": null,
+    "langchain_config_path": "./agent/config_deepseek.json",
+    "verify_module": "earth_science",
+    "use_autoplanning": false,
+    "embed_model": "./models/all-MiniLM-L6-v2",
+    "eval_output_dir": "./evaluate_langchain",
+    "output_dir": "/home/patrick/agent/Earth-Agent-main/mul_training_free/run_260415_211544_train188/results",
+    "log_dir": "/home/patrick/agent/Earth-Agent-main/mul_training_free/run_260415_211544_train188/logs"
+}

@@ -1,0 +1,6 @@
+2026-03-16 16:51:17 [INFO] 运行目录: mul_training_free/run_260316_165117_train188
+2026-03-16 16:51:17 [INFO] 训练题目: 188 道（指定ID）
+2026-03-16 16:51:17 [INFO] 总 rollouts: 564
+2026-03-16 16:51:17 [INFO] 配置快照: mul_training_free/run_260316_165117_train188/config_snapshot.json
+2026-03-18 17:41:10 [INFO] 训练完成，耗时 48:49:53
+2026-03-18 17:41:10 [INFO] 经验文件: mul_training_free/run_260316_165117_train188/results/grpo_train188_enhanced_config.json
